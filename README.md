@@ -19,13 +19,9 @@
 
 ---
 
-<table>
-<tr>
-<td width="55%" valign="top">
-
 ### About
 
-Lead Developer at [Master Education](https://mastereducation.kz) since October 2025, responsible for four interconnected EdTech platforms that serve 1,500+ students across Kazakhstan.
+Lead Developer at [Master Education](https://mastereducation.kz) since October 2025, responsible for four interconnected EdTech platforms serving 1,500+ students across Kazakhstan.
 
 I own the full stack across an SAT/IELTS testing system, a learning management system, and a student-mentor connection platform. All four run in production.
 
@@ -36,22 +32,6 @@ I own the full stack across an SAT/IELTS testing system, a learning management s
 - Progressive Web Apps with offline caching and push notifications
 - JWT authentication with four-role access control
 - End-to-end architecture: database schema through to UI
-
-</td>
-<td width="45%" valign="top" align="center">
-<br/>
-<img
-  src="https://github-readme-stats.vercel.app/api?username=FikratH&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&bg_color=0d1117&title_color=90caf9&icon_color=1565c0&text_color=c9d1d9"
-  width="100%"
-/>
-<br/><br/>
-<img
-  src="https://github-readme-stats.vercel.app/api/top-langs/?username=FikratH&layout=compact&theme=tokyonight&hide_border=true&bg_color=0d1117&title_color=90caf9&text_color=c9d1d9&langs_count=6"
-  width="100%"
-/>
-</td>
-</tr>
-</table>
 
 ---
 
@@ -88,7 +68,7 @@ Four interconnected platforms built from scratch, serving 1,500+ students across
 | Progressive Web App | Service worker, offline caching, push notifications |
 | Analytics | Student performance tracking, group statistics, teacher dashboards |
 
-**Live:** [mastereducation.kz](https://mastereducation.kz)
+**Live:** [sat.mastereducation.kz](https://sat.mastereducation.kz)
 
 </td>
 </tr>
@@ -96,21 +76,17 @@ Four interconnected platforms built from scratch, serving 1,500+ students across
 
 ---
 
-### GitHub Trophies
+### GitHub Stats
 
-<div align="center">
-  <img src="https://github-profile-trophy.vercel.app/?username=FikratH&theme=tokyonight&no-frame=true&no-bg=true&margin-w=6&column=6" width="100%"/>
-</div>
+<p align="center">
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FikratH&theme=tokyonight" width="32%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FikratH&theme=tokyonight" width="32%"/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=FikratH&theme=tokyonight&utcOffset=6" width="32%"/>
+</p>
 
----
-
-### Contribution Activity
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=FikratH&bg_color=0d1117&color=90caf9&line=1565c0&point=90caf9&hide_border=true&area=true&area_color=0a2463" width="100%"/>
-
-<div align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FikratH&theme=tokyonight&hide_border=true&background=0d1117&stroke=0a2463&ring=90caf9&fire=90caf9&currStreakLabel=90caf9&sideLabels=c9d1d9&dates=8b949e" width="62%"/>
-</div>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FikratH&theme=tokyonight&hide_border=true&background=0d1117&stroke=0a2463&ring=90caf9&fire=90caf9&currStreakLabel=90caf9&sideLabels=c9d1d9&dates=8b949e" width="60%"/>
+</p>
 
 ---
 
