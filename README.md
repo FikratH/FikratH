@@ -3,7 +3,7 @@
 </div>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=90CAF9&center=true&vCenter=true&width=680&lines=4+interconnected+EdTech+platforms+in+production;SAT+%2F+IELTS+Testing+%7C+LMS+%7C+Student+%26+Mentor+Connect;1%2C500%2B+students+across+Kazakhstan;AI+assessment+engines+with+real-time+analytics;React+%2B+ASP.NET+Core+%2B+PostgreSQL" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=19&duration=3200&pause=900&color=90CAF9&center=true&vCenter=true&width=680&lines=4+interconnected+EdTech+platforms+in+production;SAT+%2F+IELTS+Testing+%7C+LMS+%7C+Master+Connect;1%2C500%2B+students+across+Kazakhstan;AI+assessment+engines+with+real-time+analytics;React+%2B+ASP.NET+Core+%2B+PostgreSQL" />
 </p>
 
 <br/>
@@ -19,6 +19,10 @@
 
 ---
 
+<table>
+<tr>
+<td width="55%" valign="top">
+
 ### About
 
 Lead Developer at [Master Education](https://mastereducation.kz) since October 2025, responsible for four interconnected EdTech platforms serving 1,500+ students across Kazakhstan.
@@ -32,6 +36,15 @@ I own the full stack across an SAT/IELTS testing system, a learning management s
 - Progressive Web Apps with offline caching and push notifications
 - JWT authentication with four-role access control
 - End-to-end architecture: database schema through to UI
+
+</td>
+<td width="45%" valign="middle" align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FikratH&theme=tokyonight&hide_border=true&background=0d1117&stroke=0a2463&ring=90caf9&fire=90caf9&currStreakLabel=90caf9&sideLabels=c9d1d9&dates=8b949e" width="100%"/>
+  <br/><br/>
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FikratH&theme=tokyonight" width="100%"/>
+</td>
+</tr>
+</table>
 
 ---
 
@@ -73,20 +86,6 @@ Four interconnected platforms built from scratch, serving 1,500+ students across
 </td>
 </tr>
 </table>
-
----
-
-### GitHub Stats
-
-<p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=FikratH&theme=tokyonight" width="32%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=FikratH&theme=tokyonight" width="32%"/>
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=FikratH&theme=tokyonight&utcOffset=6" width="32%"/>
-</p>
-
-<p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=FikratH&theme=tokyonight&hide_border=true&background=0d1117&stroke=0a2463&ring=90caf9&fire=90caf9&currStreakLabel=90caf9&sideLabels=c9d1d9&dates=8b949e" width="60%"/>
-</p>
 
 ---
 
